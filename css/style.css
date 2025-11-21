@@ -1,0 +1,43 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html, body {
+    height: 100%;
+    min-height: 100%;
+}
+body {
+    font-family: 'montserratregular';
+    display: flex;
+    flex-direction: column;
+}
+main {
+    flex-grow: 1;
+}
+.container {
+    max-width: 1110px;
+    margin: 0 auto;
+}
+
+/*  Секция DELIVERY  */
+
+.devilery {
+    background: #212121;
+    color: #fff;
+}
+.devilery .container {
+    text-align: center;
+    padding-top: 80px;
+    padding-bottom: 69px;
+}
+.devilery h2 {
+    font-size: 30px;
+    margin-bottom: 13px;
+}
+.devilery h2 span {
+    font-weight: normal;
+}
+.devilery p {
+    font-size: 21px;
+}
